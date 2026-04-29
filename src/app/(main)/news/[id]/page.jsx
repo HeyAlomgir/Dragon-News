@@ -5,6 +5,24 @@ import { BiArrowBack } from "react-icons/bi";
 import { FaEye, FaShareAlt, FaStar } from "react-icons/fa";
 import { IoBookmarks } from "react-icons/io5";
 
+// export const metadata = {
+//   title: "Dragon News - details",
+//   description: "Best news portal in Bangladesh",
+// };
+
+const generateMetadata = async({params})=>{
+    const {id}=await params ;
+
+    const news = await getNewsDetaislId(id);
+    console.log(news);
+
+    return{
+        title:news[0].title,
+        description:news[0].details,
+    }
+
+}
+
 
 const NewsDetails = async({params}) => {
     const {id}=await params;

@@ -1,5 +1,6 @@
 import LeftSidebar from "@/components/homepage/news/LeftSidebar";
 import NewsCard from "@/components/homepage/news/NewsCard";
+import RightSidebar from "@/components/homepage/news/RightSidebar";
 import { getCategories, getNewsCategoriId } from "@/lib/data";
 
 const CategroyNewsPage = async({params}) => {
@@ -37,8 +38,9 @@ const CategroyNewsPage = async({params}) => {
      </div>
 
 
-     <div className="bg-yellow-400 col-span-1 md:col-span-3">
-      <h1>Login With</h1>
+     <div className=" col-span-1 md:col-span-3">
+      <h1 className="font-bold text-lg">Login With</h1>
+       <RightSidebar></RightSidebar>
      </div>
   
    </div>
